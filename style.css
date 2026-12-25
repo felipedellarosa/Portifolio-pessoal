@@ -144,6 +144,8 @@ section {
     min-height: 90vh;
     padding: 50px 2rem;
     margin-top: 80px;
+    /* As animações do AOS começam 100px fora da tela */
+    overflow-x: clip;
 }
 
 
